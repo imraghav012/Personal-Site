@@ -1,0 +1,9 @@
+.bg {
+  background: radial-gradient(circle at top right, rgb(8, 68, 233), rgb(79, 27, 221));
+}
+
+#text{
+    font-size: large;
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
