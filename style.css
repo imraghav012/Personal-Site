@@ -1,9 +1,12 @@
 .bg {
-  background: radial-gradient(circle at top right, rgb(8, 68, 233), rgb(79, 27, 221));
+  background: radial-gradient(circle at top right, rgb(3, 35, 120) 0%, rgb(90, 80, 239) 80%);
 }
 
 #text{
-    font-size: large;
     color: rgb(255, 255, 255);
     text-align: center;
+}
+
+p {
+  text-indent: 40px;
 }
